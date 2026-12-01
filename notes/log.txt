@@ -7,3 +7,7 @@ crne - nema
 treperenje - ima
 =================================================
 kao nema nista
+================================================
+**rtl deo**
+
+cpu gotov do mem
