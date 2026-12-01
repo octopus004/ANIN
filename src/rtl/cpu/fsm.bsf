@@ -1,0 +1,162 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 232 240)
+	(text "fsm" (rect 5 0 26 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 208 25 220)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "irq_line" (rect 0 0 40 14)(font "Arial" (font_size 8)))
+		(text "irq_line" (rect 21 27 61 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "psw[15..0]" (rect 0 0 61 14)(font "Arial" (font_size 8)))
+		(text "psw[15..0]" (rect 21 43 82 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "clk" (rect 0 0 15 14)(font "Arial" (font_size 8)))
+		(text "clk" (rect 21 59 36 73)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "rst_n" (rect 0 0 29 14)(font "Arial" (font_size 8)))
+		(text "rst_n" (rect 21 75 50 89)(font "Arial" (font_size 8)))
+		(line (pt 0 80)(pt 16 80))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "bus_data_in[15..0]" (rect 0 0 105 14)(font "Arial" (font_size 8)))
+		(text "bus_data_in[15..0]" (rect 21 91 126 105)(font "Arial" (font_size 8)))
+		(line (pt 0 96)(pt 16 96)(line_width 3))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "psw_data_out[0]" (rect 0 0 96 14)(font "Arial" (font_size 8)))
+		(text "psw_data_out[0]" (rect 21 107 117 121)(font "Arial" (font_size 8)))
+		(line (pt 0 112)(pt 16 112))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "psw_data_out[1]" (rect 0 0 96 14)(font "Arial" (font_size 8)))
+		(text "psw_data_out[1]" (rect 21 123 117 137)(font "Arial" (font_size 8)))
+		(line (pt 0 128)(pt 16 128))
+	)
+	(port
+		(pt 0 144)
+		(input)
+		(text "psw_data_out[2]" (rect 0 0 96 14)(font "Arial" (font_size 8)))
+		(text "psw_data_out[2]" (rect 21 139 117 153)(font "Arial" (font_size 8)))
+		(line (pt 0 144)(pt 16 144))
+	)
+	(port
+		(pt 0 160)
+		(input)
+		(text "psw_data_out[3]" (rect 0 0 96 14)(font "Arial" (font_size 8)))
+		(text "psw_data_out[3]" (rect 21 155 117 169)(font "Arial" (font_size 8)))
+		(line (pt 0 160)(pt 16 160))
+	)
+	(port
+		(pt 0 176)
+		(input)
+		(text "ir_data_out[15..0]" (rect 0 0 99 14)(font "Arial" (font_size 8)))
+		(text "ir_data_out[15..0]" (rect 21 171 120 185)(font "Arial" (font_size 8)))
+		(line (pt 0 176)(pt 16 176)(line_width 3))
+	)
+	(port
+		(pt 216 32)
+		(output)
+		(text "data_[4..0]" (rect 0 0 60 14)(font "Arial" (font_size 8)))
+		(text "data_[4..0]" (rect 135 27 195 41)(font "Arial" (font_size 8)))
+		(line (pt 216 32)(pt 200 32)(line_width 3))
+	)
+	(port
+		(pt 216 48)
+		(output)
+		(text "immed" (rect 0 0 35 14)(font "Arial" (font_size 8)))
+		(text "immed" (rect 160 43 195 57)(font "Arial" (font_size 8)))
+		(line (pt 216 48)(pt 200 48))
+	)
+	(port
+		(pt 216 64)
+		(output)
+		(text "add" (rect 0 0 21 14)(font "Arial" (font_size 8)))
+		(text "add" (rect 174 59 195 73)(font "Arial" (font_size 8)))
+		(line (pt 216 64)(pt 200 64))
+	)
+	(port
+		(pt 216 80)
+		(output)
+		(text "memdir" (rect 0 0 40 14)(font "Arial" (font_size 8)))
+		(text "memdir" (rect 155 75 195 89)(font "Arial" (font_size 8)))
+		(line (pt 216 80)(pt 200 80))
+	)
+	(port
+		(pt 216 96)
+		(output)
+		(text "sub" (rect 0 0 21 14)(font "Arial" (font_size 8)))
+		(text "sub" (rect 174 91 195 105)(font "Arial" (font_size 8)))
+		(line (pt 216 96)(pt 200 96))
+	)
+	(port
+		(pt 216 112)
+		(output)
+		(text "beq_eff" (rect 0 0 44 14)(font "Arial" (font_size 8)))
+		(text "beq_eff" (rect 151 107 195 121)(font "Arial" (font_size 8)))
+		(line (pt 216 112)(pt 200 112))
+	)
+	(port
+		(pt 216 128)
+		(output)
+		(text "cmp" (rect 0 0 23 14)(font "Arial" (font_size 8)))
+		(text "cmp" (rect 172 123 195 137)(font "Arial" (font_size 8)))
+		(line (pt 216 128)(pt 200 128))
+	)
+	(port
+		(pt 216 144)
+		(output)
+		(text "beq3" (rect 0 0 28 14)(font "Arial" (font_size 8)))
+		(text "beq3" (rect 167 139 195 153)(font "Arial" (font_size 8)))
+		(line (pt 216 144)(pt 200 144))
+	)
+	(port
+		(pt 216 160)
+		(output)
+		(text "jmp" (rect 0 0 18 14)(font "Arial" (font_size 8)))
+		(text "jmp" (rect 177 155 195 169)(font "Arial" (font_size 8)))
+		(line (pt 216 160)(pt 200 160))
+	)
+	(drawing
+		(rectangle (rect 16 16 200 208))
+	)
+)
